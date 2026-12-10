@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizzes | STEMinist</title>
+<link rel="stylesheet" href="style.css">
+<script src="quizzes.js"></script>
+</head>
+<body>
+
+    <nav>
+      <ul>
+        <li>
+          <a href= "home.html">Home</a>
+        </li>
+        <li>
+          <a href= "faq.html">Frequently Asked Questions</a>
+        </li>
+        <li>
+          <a href= "timeline.html">Time Line</a>
+        </li>
+        <li>
+          <a href= "quizzes.html">Quizzes</a>
+        </li>
+      </ul>
+    </nav>
+
+<div class="header">
+  <img src="logo.jpg" width="50">
+  <span class="logo-text">STEMinist</span>
+</div>
+
+<div class="top">
+  <h1>Cecilia Payne <span class="pink">QUIZ</span></h1>
+</div>
+
+</body>
+
+<div id="container">
+		<center><header>
+			<p>How much do you know about Cecilia Payne?</p>
+		</header></center>
+		<section>
+			<div id="error"></div>
+
+            <div id="score"></div>
+
+            <form name="QuizForm" onsubmit="return submitAnswers()">
+				<h1>1. Is Cecilia Payne an astronomer?</h1>
+				<label><input type="radio" name="q1" value="a"/> Yes </label><br>
+				<label><input type="radio" name="q1" value="b"/> No </label><br>
+
+				<h1>2. When was Cecilia Payne born?</h1>
+				<label><input type="radio" name="q2" value="a"/> May 10, 1900 </label><br>
+				<label><input type="radio" name="q2" value="b"/> April 20, 1888 </label><br>
+				<label><input type="radio" name="q2" value="c"/> February 20, 1992 </label><br>
+				<label><input type="radio" name="q2" value="d"/> August 1, 1922 </label><br>
+
+				<h1>3. What school was Cecilia Payne the first female professor at?</h1>
+				<label><input type="radio" name="q3" value="a"/> Stevens Institute of Technology </label><br>
+				<label><input type="radio" name="q3" value="b"/> Harvard University </label><br>
+				<label><input type="radio" name="q3" value="c"/> Cornell University </label><br>
+				<label><input type="radio" name="q3" value="d"/> Stanford University </label><br>
+
+				<h1>4. Where was Ceccilia Payne the first person to become a female professor in?</h1>
+				<label><input type="radio" name="q4" value="a"/> University of California Irvine </label><br>
+				<label><input type="radio" name="q4" value="b"/> Radcliffe College </label><br>
+				<label><input type="radio" name="q4" value="c"/> Georgia Institute of Technology </label><br>
+				<label><input type="radio" name="q4" value="d"/> Boston College </label><br>
+
+				<h1>5. What interstellar event inspired Payne's interest in astronomy?</h1>
+				<label><input type="radio" name="q5" value="a"/> Halley's Comet </label><br>
+				<label><input type="radio" name="q5" value="b"/> Interstellar- Directed by Christopher Nolan </label><br>
+				<label><input type="radio" name="q5" value="c"/> The Big Bang</label><br>
+				<label><input type="radio" name="q5" value="d"/> Super Moon </label><br>
+
+				<h1>6. What University did Ceccilia Payne attend?</h1>
+				<label><input type="radio" name="q6" value="a"/> Cambridge University </label><br>
+				<label><input type="radio" name="q6" value="b"/> Rutgers University </label><br>
+				<label><input type="radio" name="q6" value="c"/> Cooper Union </label><br>
+				<label><input type="radio" name="q6" value="d"/> Arizona State University </label><br>
+
+				<h1>7. What year did Ceccilia Payne immigrate to America?</h1>
+				<label><input type="radio" name="q7" value="a"/> 1949 </label><br>
+				<label><input type="radio" name="q7" value="b"/> 1923 </label><br>
+				<label><input type="radio" name="q7" value="c"/> 2008 </label><br>
+				<label><input type="radio" name="q7" value="d"/> 1920 </label><br>
+
+				<h1>8. What job did Ceccilia Payne's husband have?</h1>
+				<label><input type="radio" name="q8" value="a"/> Actor </label><br>
+				<label><input type="radio" name="q8" value="b"/> Astronomer </label><br>
+				<label><input type="radio" name="q8" value="c"/> Priest </label><br>
+				<label><input type="radio" name="q8" value="d"/> Streamer </label><br>
+
+				<h1>9. Which is NOT a prestigious academic society that Payne was a part of?</h1>
+				<label><input type="radio" name="q9" value="a"/> National English Honor Society </label><br>
+				<label><input type="radio" name="q9" value="b"/> American Academy of Arts & Sciences </label><br>
+				<label><input type="radio" name="q9" value="c"/> American Philosophical Society </label><br>
+				<label><input type="radio" name="q9" value="d"/> Royal Astronomical Society </label><br>
+
+				<h1>10. How many honorary degrees did Payne earn? </h1>
+				<label><input type="radio" name="q10" value="a"/> 6 </label><br>
+				<label><input type="radio" name="q10" value="b"/> 7 </label><br>
+				<label><input type="radio" name="q10" value="c"/> 2 </label><br>
+				<label><input type="radio" name="q10" value="d" id="q10d"/> 3 </label><br>
+
+				<h1>11. What did Payne die of? </h1>
+				<label><input type="radio" name="q11" value="a"/> Tuberculosis </label><br>
+				<label><input type="radio" name="q11" value="b"/> Lung Cancer </label><br>
+				<label><input type="radio" name="q11" value="c"/> Heart Attack </label><br>
+				<label><input type="radio" name="q11" value="d"/> Murder </label><br>
+
+				<h1>12. She discovered that stars are primarily composed of... </h1>
+				<label><input type="radio" name="q12" value="a"/> Hydrogen and Helium </label><br>
+				<label><input type="radio" name="q12" value="b"/> Carbon and Oxygen </label><br>
+				<label><input type="radio" name="q12" value="c"/> Nitrogen and Argon </label><br>
+				<label><input type="radio" name="q12" value="d"/> Iron and Nickel </label><br>
+				<br><br>
+				<input type="submit"/>
+				<input type="reset" style="float:right"/>
+			</form>
+			</div>
+		</section>
+	</div>
+
+<div class="footer">
+  <p>[Created by Erin Enriquez, Ze Fretta, Maija Cantwell]</p>
+</div>
+
+</body>
+</html>

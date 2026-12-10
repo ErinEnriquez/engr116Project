@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizzes | STEMinist</title>
+<link rel="stylesheet" href="style.css">
+<script src="quizzes.js"></script>
+</head>
+<body>
+
+    <nav>
+      <ul>
+        <li>
+          <a href= "home.html">Home</a>
+        </li>
+        <li>
+          <a href= "faq.html">Frequently Asked Questions</a>
+        </li>
+        <li>
+          <a href= "timeline.html">Time Line</a>
+        </li>
+        <li>
+          <a href= "quizzes.html">Quizzes</a>
+        </li>
+      </ul>
+    </nav>
+
+<div class="header">
+  <img src="logo.jpg" width="50">
+  <span class="logo-text">STEMinist</span>
+</div>
+
+<div class="top">
+  <h1>Alice Ball <span class="pink">QUIZ</span></h1>
+</div>
+
+</body>
+
+<div id="container">
+		<center><header>
+			<p>How much do you know about Rosalind Franklin?</p>
+		</header></center>
+		<section>
+			<div id="error"></div>
+
+            <div id="score"></div>
+
+            <form name="QuizForm" onsubmit="return submitAnswers()">
+				<h1>1. Is Rosalind Franklin a chemist?</h1>
+				<label><input type="radio" name="q1" value="a"/> Yes </label><br>
+				<label><input type="radio" name="q1" value="b"/> No </label><br>
+
+				<h1>2. Where in England is Rosalind Franklin from?</h1>
+				<label><input type="radio" name="q2" value="a"/> London</label><br>
+				<label><input type="radio" name="q2" value="b"/> Derry </label><br>
+				<label><input type="radio" name="q2" value="c"/> Paris </label><br>
+				<label><input type="radio" name="q2" value="d"/> Cambridge </label><br>
+
+				<h1>3. What structure did Rosalind Franklin newly define?</h1>
+				<label><input type="radio" name="q3" value="a"/> Lewis Structure </label><br>
+				<label><input type="radio" name="q3" value="b"/> Double Helix Structure </label><br>
+				<label><input type="radio" name="q3" value="c"/> Resonance Structure </label><br>
+				<label><input type="radio" name="q3" value="d"/> Gannt Chart </label><br>
+
+				<h1>4. What rock did Franklin discover the structure of?</h1>
+				<label><input type="radio" name="q4" value="a"/> Diamond </label><br>
+				<label><input type="radio" name="q4" value="b"/> Coal </label><br>
+				<label><input type="radio" name="q4" value="c"/> Amethyst  </label><br>
+				<label><input type="radio" name="q4" value="d"/> Lapis Lazuli </label><br>
+
+				<h1>5. Why was Franklin not initially creditted for her DNA helix discovery?</h1>
+				<label><input type="radio" name="q5" value="a"/> 2 men at her university took the credit for it </label><br>
+				<label><input type="radio" name="q5" value="b"/> She died before she could publish it </label><br>
+				<label><input type="radio" name="q5" value="c"/> The university kept rejecting her submisisons to publish </label><br>
+				<label><input type="radio" name="q5" value="d"/> The university claimed she used A.I. </label><br>
+
+				<h1>6. How did Franklin die?</h1>
+				<label><input type="radio" name="q6" value="a"/> Ovarian Cancer</label><br>
+				<label><input type="radio" name="q6" value="b"/> Airplane Crash </label><br>
+				<label><input type="radio" name="q6" value="c"/> Struck by Lightning</label><br>
+				<label><input type="radio" name="q6" value="d"/> Appendix Burst </label><br>
+
+				<h1>7. What college did Rosalind Franklin make her discovery in x-ray diffraction?</h1>
+				<label><input type="radio" name="q7" value="a"/> Cambridge University </label><br>
+				<label><input type="radio" name="q7" value="b"/> King's College London </label><br>
+				<label><input type="radio" name="q7" value="c"/> Oxford University </label><br>
+				<label><input type="radio" name="q7" value="d"/> University of Dublin</label><br>
+
+				<h1>8. What did Franklin major in in college?</h1>
+				<label><input type="radio" name="q8" value="a"/> Physics </label><br>
+				<label><input type="radio" name="q8" value="b"/> Natural Sciences </label><br>
+				<label><input type="radio" name="q8" value="c"/> Chemistry </label><br>
+				<label><input type="radio" name="q8" value="d"/> German Literature </label><br>
+
+				<h1>9. How did Rosalind Franklin fulfill her National Service Act?</h1>
+				<label><input type="radio" name="q9" value="a"/> Working at the British Coal Utilisation Research Association </label><br>
+				<label><input type="radio" name="q9" value="b"/> Acting as a nurse on the frontlines </label><br>
+				<label><input type="radio" name="q9" value="c"/> Assisting Oppenheimer in the Manhattan Project</label><br>
+				<label><input type="radio" name="q9" value="d"/> Helping Erin with their chemistry homework </label><br>
+
+				<h1>10. Which of the following is a term that Rosalind Franklin had termed?</h1>
+				<label><input type="radio" name="q10" value="a"/> Graphitising carbon </label><br>
+				<label><input type="radio" name="q10" value="b"/> Oxidation state </label><br>
+				<label><input type="radio" name="q10" value="c"/> Gas calorimetry </label><br>
+				<label><input type="radio" name="q10" value="d" id="q10d"/> Molarity</label><br>
+
+				<h1>11. Did Franklin's family assist in hiding Jewish People from the Nazis? </h1>
+				<label><input type="radio" name="q11" value="a"/> No </label><br>
+				<label><input type="radio" name="q11" value="b"/> Yes </label><br>
+				<label><input type="radio" name="q11" value="c"/> Perhaps </label><br>
+				<label><input type="radio" name="q11" value="d"/> I don't know </label><br>
+
+				<h1>12. A former student of who had befriended Rosalind Franklin? </h1>
+				<label><input type="radio" name="q12" value="a"/> Alice Ball</label><br>
+				<label><input type="radio" name="q12" value="b"/> Marie Curie </label><br>
+				<label><input type="radio" name="q12" value="c"/> Rosalind Franklin </label><br>
+				<label><input type="radio" name="q12" value="d"/> Erin Enriquez</label><br>
+				<br><br>
+				<input type="submit"/>
+				<input type="reset" style="float:right"/>
+			</form>
+			</div>
+		</section>
+	</div>
+
+<div class="footer">
+  <p>[Created by Erin Enriquez, Ze Fretta, Maija Cantwell]</p>
+</div>
+
+</body>
+</html>

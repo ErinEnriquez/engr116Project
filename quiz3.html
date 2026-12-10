@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizzes | STEMinist</title>
+<link rel="stylesheet" href="style.css">
+<script src="quizzes.js"></script>
+</head>
+<body>
+
+    <nav>
+      <ul>
+        <li>
+          <a href= "home.html">Home</a>
+        </li>
+        <li>
+          <a href= "faq.html">Frequently Asked Questions</a>
+        </li>
+        <li>
+          <a href= "timeline.html">Time Line</a>
+        </li>
+        <li>
+          <a href= "quizzes.html">Quizzes</a>
+        </li>
+      </ul>
+    </nav>
+
+<div class="header">
+  <img src="logo.jpg" width="50">
+  <span class="logo-text">STEMinist</span>
+</div>
+
+<div class="top">
+  <h1>Katherine Johnson <span class="pink">QUIZ</span></h1>
+</div>
+
+</body>
+
+<div id="container">
+		<center><header>
+			<p>How much do you know about Katherine Johnson?</p>
+		</header></center>
+		<section>
+			<div id="error"></div>
+
+            <div id="score"></div>
+
+            <form name="QuizForm" onsubmit="return submitAnswers()">
+				<h1>1. Is Katherine Johnson a mathematician?</h1>
+				<label><input type="radio" name="q1" value="a"/> Yes </label><br>
+				<label><input type="radio" name="q1" value="b"/> No </label><br>
+
+				<h1>2. When was Katherine Johnson born?</h1>
+				<label><input type="radio" name="q2" value="a"/> August 26, 1918 </label><br>
+				<label><input type="radio" name="q2" value="b"/> August 10, 1928 </label><br>
+				<label><input type="radio" name="q2" value="c"/> February 2, 1922 </label><br>
+				<label><input type="radio" name="q2" value="d"/> January 12, 1916 </label><br>
+
+				<h1>3. What is Katherine Johnson from?</h1>
+				<label><input type="radio" name="q3" value="a"/> New Jersey </label><br>
+				<label><input type="radio" name="q3" value="b"/> West Virginia</label><br>
+				<label><input type="radio" name="q3" value="c"/> Delaware</label><br>
+				<label><input type="radio" name="q3" value="d"/> Maryland </label><br>
+
+				<h1>4. What university did Johnson attend?</h1>
+				<label><input type="radio" name="q4" value="a"/> Princeton University </label><br>
+				<label><input type="radio" name="q4" value="b"/> West Virginia State University </label><br>
+				<label><input type="radio" name="q4" value="c"/> University of Delaware </label><br>
+				<label><input type="radio" name="q4" value="d"/> University of Maryland </label><br>
+
+				<h1>5. What year did Katherin Johnson start working for the National Advisory Committee for Aeronautics?</h1>
+				<label><input type="radio" name="q5" value="a"/> 1953 </label><br>
+				<label><input type="radio" name="q5" value="b"/> 1977 </label><br>
+				<label><input type="radio" name="q5" value="c"/> 1942</label><br>
+				<label><input type="radio" name="q5" value="d"/> 1952 </label><br>
+
+				<h1>6. How many research reports did Johnson co-author/author?</h1>
+				<label><input type="radio" name="q6" value="a"/> 26 </label><br>
+				<label><input type="radio" name="q6" value="b"/> 25 </label><br>
+				<label><input type="radio" name="q6" value="c"/> 50 </label><br>
+				<label><input type="radio" name="q6" value="d"/> 22 </label><br>
+
+				<h1>7. Which of these is a space mission that Johnson did NOT work on?</h1>
+				<label><input type="radio" name="q7" value="a"/> Freedom 7 </label><br>
+				<label><input type="radio" name="q7" value="b"/> Apollo 13 </label><br>
+				<label><input type="radio" name="q7" value="c"/> Apollo 11 </label><br>
+				<label><input type="radio" name="q7" value="d"/> Friendship 7 </label><br>
+
+				<h1>8. What major did Johnson study?</h1>
+				<label><input type="radio" name="q8" value="a"/> Physics & English </label><br>
+				<label><input type="radio" name="q8" value="b"/> Mathematics & French </label><br>
+				<label><input type="radio" name="q8" value="c"/> Chemistry & Spanish </label><br>
+				<label><input type="radio" name="q8" value="d"/> Astronomy & German </label><br>
+
+				<h1>9. How old was Katherine Johnson when she started high school?</h1>
+				<label><input type="radio" name="q9" value="a"/> 8 </label><br>
+				<label><input type="radio" name="q9" value="b"/> 10 </label><br>
+				<label><input type="radio" name="q9" value="c"/> 3 </label><br>
+				<label><input type="radio" name="q9" value="d"/> 7 </label><br>
+
+				<h1>10. What were her calculations used for? </h1>
+				<label><input type="radio" name="q10" value="a"/> Space missions </label><br>
+				<label><input type="radio" name="q10" value="b"/> Military operations </label><br>
+				<label><input type="radio" name="q10" value="c"/> Medical research </label><br>
+				<label><input type="radio" name="q10" value="d" id="q10d"/> Educational purposes </label><br>
+
+				<h1>11. What did national organization was Johnson a founding member of? </h1> //b
+				<label><input type="radio" name="q11" value="a"/> Federal Trade Commission </label><br>
+				<label><input type="radio" name="q11" value="b"/> National Aeronautics & Space Administration </label><br>
+				<label><input type="radio" name="q11" value="c"/> Department of War </label><br>
+				<label><input type="radio" name="q11" value="d"/> Department of Education </label><br>
+
+                //b
+				<h1>12. What was the name of the group of women she worked with at the National Advisory Committee for Aeronatuics?</h1>
+				<label><input type="radio" name="q12" value="a"/> East Calculators </label><br>
+				<label><input type="radio" name="q12" value="b"/> West Computers </label><br>
+				<label><input type="radio" name="q12" value="c"/> North Streamers </label><br>
+				<label><input type="radio" name="q12" value="d"/> South Loggers </label><br>
+				<br><br>
+				<input type="submit"/>
+				<input type="reset" style="float:right"/>
+			</form>
+			</div>
+		</section>
+	</div>
+
+<div class="footer">
+  <p>[Created by Erin Enriquez, Ze Fretta, Maija Cantwell]</p>
+</div>
+
+</body>
+</html>
